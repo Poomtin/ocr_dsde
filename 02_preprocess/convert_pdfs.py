@@ -13,7 +13,7 @@ sys.path.append(str(Path(__file__).parent.parent))
 from config import IMAGE_DIR
 
 # ===== CONFIG =====
-PDF_ROOT = Path(r"D:\ocr\ocr\3")
+PDF_ROOT = Path(r"C:\Users\poomt\OneDrive\Desktop\DataSciPDF")
 OUT_DIR = IMAGE_DIR / "election"
 DPI = 300  # Good balance of quality vs file size
 SKIP_LAST_PAGE = True  # Skip signature page
